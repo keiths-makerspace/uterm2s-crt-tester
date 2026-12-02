@@ -1,0 +1,18 @@
+board,ref,qty,part,value,package,notes
+video-adapter,U1,1,74HCT244 octal buffer,,DIP-20,74ACT244 also works; not 74HC244
+video-adapter,U1-socket,1,IC socket,20-pin,DIP-20,
+video-adapter,R1-R8,8,resistor,47R,1/4W axial,33R-68R acceptable
+video-adapter,RN1,1,bussed resistor network,8x10k,SIP-9,or 8 discrete 10k to GND
+video-adapter,C1,1,ceramic capacitor,100nF,radial,at U1
+video-adapter,C2,1,capacitor,10uF,radial,bulk
+video-adapter,CN1,1,pin header + 10-way ribbon,1x10,2.54mm,from uTerm2-S tap header H1
+video-adapter,CN2,1,D-sub female,DE-9,panel mount,to monitor
+video-adapter,JP1,1,pin header + shunt,1x3,2.54mm,EGA / CGA-MDA select
+uterm2s,H1,1,pin header,1x10,2.54mm,tap header fitted to the uTerm2-S
+control-panel,P1,1,mini-DIN 6 male plug + cable,,,or cut PS/2 extension cable
+control-panel,U1,1,LDO regulator,3.3V,TO-92 / SOT-23-5,MCP1700-3302E or AP2112K-3.3
+control-panel,C1-C2,2,ceramic capacitor,1uF,radial,
+control-panel,R1-R2,2,resistor,4k7,1/4W axial,omit if OLED module has pull-ups
+control-panel,DS1,1,OLED module I2C,128x64,SSD1306 0.96in or SH1106 1.3in,
+control-panel,U2,1,PCF8574 or PCF8574A I/O expander,,DIP-16 or module,
+control-panel,SW1-SW8,8,tactile switch,6mm,,red cap for SAFE
